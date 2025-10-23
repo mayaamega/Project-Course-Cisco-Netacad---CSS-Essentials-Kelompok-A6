@@ -1,12 +1,19 @@
 👨‍💻 Kontributor
 Kelompok A6
 Nama Anggota:
+
 Hilda Zahra Hamida (A710220094 )
+
 Maya Mega Kartika (A710230009)
+
 Zulfa Fitri Delafani (A710230021)
+
 Ihya Alfidhah Muzakhrof (A710230038)
+
 Azzun Adna (A710230017)
+
 Syahrial Pamudha Wardhana (A710230019)
+
 Program Studi: Pendidikan Teknik Informatika
 Universitas: Universitas Muhammadiyah Surakarta (UMS)
 Kursus: Cisco Networking Academy – CSS Essentials
