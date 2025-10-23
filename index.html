@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Learning CSS Essentials - Cisco NetAcad Integration</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Ikon Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- File CSS Eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>E-Learning: CSS Essentials</h1>
+    <p>Integrasi Project Cisco dalam satu laman pembelajaran interaktif</p>
+  </header>
+
+  <!-- Navigasi -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#">CSS Lab</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#project1">1.10</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project2">2.10</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project3">3.10</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project4">4.8</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project5">5.10</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project6">6.8</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project7">7.11</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- PROJECT 1 -->
+    <section id="project1">
+      <h2>Project 1.10: Styling a Simple Web Page</h2>
+      <p>Styling sebuah halaman web sederhana pada dasarnya adalah tentang menggunakan <strong>CSS (Cascading Style Sheets)</strong> untuk membuat konten yang terstruktur (dibuat dengan HTML) menjadi menarik, mudah dibaca, dan terorganisir. Prosesnya dimulai dengan menautkan file CSS eksternal ke dokumen HTML, kemudian menerapkan berbagai properti seperti warna, ukuran font, tata letak, dan margin agar tampilan halaman menjadi konsisten dan profesional.</p>
+    </section>
+
+    <!-- PROJECT 2 -->
+    <section id="project2">
+      <h2>Project 2.10: Creating a Portfolio Page</h2>
+
+      <div class="portfolio-item">
+        <h3>Portfolio 1</h3>
+        <img src="project1.png" alt="foto kecil 1" style="width: 100%; height: 90x; object-fit: cover;">
+      </div>
+
+      <div class="portfolio-item">
+        <h3>Portfolio 2</h3>
+        <img src="project2.png" alt="foto kecil 2" style="width:100%; height: 90x; object-fit: cover;">
+      </div>
+    </section>
+
+    <!-- PROJECT 3 -->
+    <section id="project3">
+      <h2>Project 3.10: Product Showcase</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="product-card">
+            <img src="project1.png" "Product 1" class=img-fluid mb-1">
+            <h5>Produk A</h5><p>Harga: Rp250.000</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="product-card">
+            <img src="project2.png "Product 2" class="img-fluid mb-2">
+           <h5>Produk C</h5><p>Harga: Rp300.000</p>
+          </div>
+        </div>
+    </section>
+
+<!-- 💠 Project 5.10: Flexbox & CSS Grid -->
+<section id="project5" style="margin-top: 50px;">
+  <h2>💠 Project 5.10: Flexbox & CSS Grid</h2>
+
+  <h3>Materi:</h3>
+  <p>
+    Flexbox dan CSS Grid adalah dua sistem tata letak modern yang mempermudah desain halaman web.
+  </p>
+  <p>
+    <strong>Flexbox</strong> digunakan untuk mengatur elemen secara horizontal atau vertikal dengan mudah,
+    sementara <strong>CSS Grid</strong> lebih kuat untuk mengatur struktur dua dimensi (baris dan kolom).
+  </p>
+
+  <div style="
+    background-color: #f8f9fa;
+    border-left: 4px solid #0d6efd;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 15px 0;">
+    <code>
+      display: flex; &nbsp;&nbsp;&nbsp;/* Untuk Flexbox */<br>
+      display: grid; &nbsp;&nbsp;&nbsp;/* Untuk Grid */<br>
+      grid-template-areas:<br>
+      &nbsp;&nbsp;"header header"<br>
+      &nbsp;&nbsp;"main sidebar"<br>
+      &nbsp;&nbsp;"footer footer";
+    </code>
+  </div>
+
+  <h3>Tujuan Pembelajaran:</h3>
+  <ul>
+    <li>Membedakan penggunaan <strong>Flexbox</strong> dan <strong>Grid</strong>.</li>
+    <li>Mampu membuat tata letak halaman responsif dan rapi menggunakan dua teknik ini.</li>
+  </ul>
+
+  <hr style="margin: 25px 0;">
+
+  <h3>Contoh Tata Letak Flexbox & Grid:</h3>
+
+  <!-- Contoh Flexbox -->
+  <div style="margin-bottom: 30px;">
+    <h4>✨ Contoh Flexbox:</h4>
+    <div style="
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background-color: #e3f2fd;
+      padding: 15px;
+      border-radius: 10px;
+      gap: 15px;
+      flex-wrap: wrap;">
+      <div style="
+        background-color: #2196f3;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 120px;
+        text-align: center;">
+        Flex 1
+      </div>
+      <div style="
+        background-color: #64b5f6;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 120px;
+        text-align: center;">
+        Flex 2
+      </div>
+      <div style="
+        background-color: #90caf9;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 120px;
+        text-align: center;">
+        Flex 3
+      </div>
+    </div>
+  </div>
+
+  <hr>
+</section>
+
+<!-- 💠 Project 6.8: Transitions & Animations -->
+<section id="project6" style="margin-top: 50px;">
+  <h2>💠 Project 6.8: Transitions & Animations</h2>
+
+  <h3>Materi:</h3>
+  <p>
+    Transisi dan animasi menambahkan efek dinamis agar tampilan web lebih hidup.
+  </p>
+  <p>
+    <strong>Transition:</strong> memberikan efek perubahan halus saat elemen berubah keadaan (misalnya saat pointer diarahkan atau <em>hover</em>).
+  </p>
+  <p>
+    <strong>Animation:</strong> membuat elemen bergerak atau berubah terus-menerus menggunakan <code>@keyframes</code>.
+  </p>
+
+  <div style="
+    background-color: #f8f9fa;
+    border-left: 4px solid #48bb78;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 15px 0;">
+    <code>
+      transition: transform 0.3s ease;<br>
+      @keyframes fadeIn {<br>
+      &nbsp;&nbsp;from { opacity: 0; }<br>
+      &nbsp;&nbsp;to { opacity: 1; }<br>
+      }
+    </code>
+  </div>
+
+  <h3>Tujuan Pembelajaran:</h3>
+  <ul>
+    <li>Mampu menambahkan efek interaktif yang menarik tanpa JavaScript.</li>
+    <li>Menguasai penggunaan <code>@keyframes</code> dan <code>transition</code>.</li>
+  </ul>
+
+  <hr style="margin: 25px 0;">
+
+  <h3>Contoh Transisi dan Animasi:</h3>
+
+  <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-top: 20px;">
+    <!-- Kartu 1 -->
+    <div class="card-animasi" style="
+      width: 200px;
+      height: 150px;
+      background-color: #90cdf4;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      transition: transform 0.4s ease, background-color 0.4s ease;
+      animation: fadeIn 1.5s ease;">
+      Hover Aku 💫
+    </div>
+
+    <!-- Kartu 2 -->
+    <div class="card-animasi" style="
+      width: 200px;
+      height: 150px;
+      background-color: #63b3ed;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      transition: transform 0.4s ease, background-color 0.4s ease;
+      animation: fadeIn 2s ease;">
+      Gerak Halus 🌈
+    </div>
+  </div>
+
+  <style>
+    /* Efek saat dihover */
+    .card-animasi:hover {
+      transform: scale(1.1) rotate(3deg);
+      background-color: #ffffff;
+    }
+
+    /* Animasi muncul lembut */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <p style="text-align:center; font-style: italic; margin-top: 15px;">
+    *Arahkan kursor ke kartu di atas untuk melihat efek transisi dan animasi.*
+  </p>
+</section>
+
+
+<!-- 💠 Project 7.11: Responsive Webpage (Bootstrap) -->
+<section id="project7">
+  <h2>💠 Project 7.11: Responsive Webpage (Bootstrap)</h2>
+  <p><strong>Materi:</strong><br>
+  Bootstrap adalah framework CSS yang memudahkan pembuatan halaman responsif dengan cepat.
+  Bootstrap menggunakan <em>grid system</em> (12 kolom) yang menyesuaikan ukuran layar otomatis.
+  </p>
+
+  <div class="example-code">
+    <p>Contoh:</p>
+    <pre>
+&lt;div class="row"&gt;
+  &lt;div class="col-md-4"&gt;Kolom 1&lt;/div&gt;
+  &lt;div class="col-md-4"&gt;Kolom 2&lt;/div&gt;
+  &lt;div class="col-md-4"&gt;Kolom 3&lt;/div&gt;
+&lt;/div&gt;
+    </pre>
+  </div>
+
+  <!-- Contoh tampilan Bootstrap Grid -->
+  <div class="bootstrap-example container text-center mt-4">
+    <div class="row">
+      <div class="col-md-4 p-3 bg-primary text-white rounded">Kolom 1</div>
+      <div class="col-md-4 p-3 bg-success text-white rounded">Kolom 2</div>
+      <div class="col-md-4 p-3 bg-info text-white rounded">Kolom 3</div>
+    </div>
+  </div>
+
+  <p><strong>Tujuan Pembelajaran:</strong></p>
+  <ul>
+    <li>Menggunakan grid system Bootstrap untuk membuat tata letak responsif.</li>
+    <li>Memahami kelas utility Bootstrap untuk styling cepat.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>💠 Final Lab Project: Comprehensive Web Design</h2>
+
+  <p><strong>Materi:</strong> Proyek akhir ini merupakan integrasi dari seluruh modul <em>CSS Essentials</em>. 
+  Mahasiswa harus mampu menggabungkan berbagai teknik desain web modern, termasuk:</p>
+
+  <ul>
+    <li>Styling dasar (modul 1–2)</li>
+    <li>Layout modern (Flexbox & Grid)</li>
+    <li>Animasi interaktif</li>
+    <li>Responsivitas menggunakan Bootstrap</li>
+    <li>Prinsip aksesibilitas web</li>
+  </ul>
+
+  <h3>Tujuan Pembelajaran:</h3>
+  <ul>
+    <li>Menghasilkan satu halaman web e-learning lengkap, interaktif, dan mudah diakses.</li>
+    <li>Menunjukkan kemampuan menggabungkan seluruh konsep CSS secara utuh.</li>
+  </ul>
+
+  <hr>
+
+  <h3>💻 Contoh Hasil Integrasi:</h3>
+  <p>Berikut contoh elemen halaman web yang menggabungkan beberapa konsep:</p>
+
+  <div class="container my-4 p-3 border rounded shadow-sm" style="background-color:#ffffff;">
+    <header class="text-center bg-primary text-white py-3 rounded-top fadeIn">
+      <h2>Web E-Learning Project</h2>
+      <p>Menggabungkan semua konsep CSS Essentials</p>
+    </header>
+
+    <div class="d-flex flex-wrap justify-content-center align-items-center my-3 gap-3">
+      <div class="p-3 bg-info text-white rounded flex-fill text-center" style="min-width: 150px;">
+        Flexbox Layout
+      </div>
+      <div class="p-3 bg-success text-white rounded flex-fill text-center" style="min-width: 150px;">
+        CSS Grid
+      </div>
+      <div class="p-3 bg-warning text-dark rounded flex-fill text-center" style="min-width: 150px;">
+        Animation
+      </div>
+      <div class="p-3 bg-secondary text-white rounded flex-fill text-center" style="min-width: 150px;">
+        Responsive Bootstrap
+      </div>
+    </div>
+
+    <div class="text-center my-3 fade-box fadeIn" style="margin:auto; width:120px; height:120px; border-radius:15px; background:#00b4d8;">
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 rounded-bottom">
+      <p>Aksesibilitas: <a href="#" style="color:#ffd60a; text-decoration:none;">Skip to content</a></p>
+      <p>© 2025 E-Learning Design Project by Kelompok A6</p>
+    </footer>
+  </div>
+</section>
+
+  <button id="scrollTopBtn" title="Kembali ke Atas">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script>
+    // Tombol scroll ke atas
+    const btn = document.getElementById("scrollTopBtn");
+    window.onscroll = () => {
+      if (document.documentElement.scrollTop > 200) btn.style.display = "block";
+      else btn.style.display = "none";
+    };
+    btn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+  </script>
+
+</body>
+</html>

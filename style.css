@@ -1,0 +1,296 @@
+/* ============================================================
+   🌐 COMPLETE CSS — PROJECT 1 s/d PROJECT 7
+   ============================================================ */
+
+/* ==== PROJECT 7 (BOOTSTRAP RESPONSIVE) ==== */
+#project7 .bootstrap-example .row {
+  margin-top: 20px;
+}
+
+#project7 .bootstrap-example .col-md-4 {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#project7 .bootstrap-example .col-md-4:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+#project7 ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+#project7 ul li {
+  margin-bottom: 8px;
+}
+
+/* ==== GLOBAL STYLE ==== */
+:root {
+  --primary: #007bff;
+  --secondary: #6c757d;
+  --light-bg: #f8f9fa;
+  --dark: #212529;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark);
+  scroll-behavior: smooth;
+}
+
+header {
+  background: linear-gradient(90deg, var(--primary), #00aaff);
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+  animation: fadeIn 1s ease-in;
+}
+
+header h1 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  opacity: 0.9;
+  font-size: 1.1rem;
+}
+
+/* ==== Tambahan: Teks Header Final Project Jadi Putih ==== */
+header.text-center.bg-primary.text-white.py-3.rounded-top.fadeIn h2,
+header.text-center.bg-primary.text-white.py-3.rounded-top.fadeIn p {
+  color: white !important;
+}
+
+/* ==== NAVIGATION ==== */
+nav {
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+nav .nav-link {
+  color: var(--dark) !important;
+  transition: color 0.3s ease;
+}
+
+nav .nav-link:hover {
+  color: var(--primary) !important;
+}
+
+/* ==== SECTIONS ==== */
+main {
+  padding: 40px 20px;
+}
+
+section {
+  margin-bottom: 60px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ==== PROJECT 2 (PORTFOLIO) ==== */
+#project2 .portfolio-item {
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+#project2 .portfolio-item:hover {
+  transform: scale(1.05);
+}
+
+/* ==== PROJECT 3 (PRODUCT SHOWCASE) ==== */
+.product-card {
+  background-color: #e9ecef;
+  border-radius: 8px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  background-color: #d9e2ec;
+}
+
+/* ==== PROJECT 4 (MULTI-COLUMN) ==== */
+#project4 div {
+  column-count: 3;
+  column-gap: 20px;
+}
+
+@media (max-width: 768px) {
+  #project4 div {
+    column-count: 1;
+  }
+}
+
+/* ==== PROJECT 5 (FLEXBOX + GRID) ==== */
+
+/* FLEXBOX DEMO */
+.flex-demo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #e3f2fd;
+  padding: 15px;
+  border-radius: 10px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.flex-demo div {
+  background-color: #2196f3;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 120px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.flex-demo div:nth-child(2) {
+  background-color: #64b5f6;
+}
+
+.flex-demo div:nth-child(3) {
+  background-color: #90caf9;
+}
+
+.flex-demo div:hover {
+  transform: scale(1.1);
+}
+
+/* GRID DEMO */
+.grid-demo {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "main sidebar"
+    "footer footer";
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+  padding: 10px;
+  background-color: #f1f8e9;
+  border-radius: 10px;
+}
+
+.grid-demo .header {
+  grid-area: header;
+  background-color: #8bc34a;
+  color: white;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.grid-demo .main {
+  grid-area: main;
+  background-color: #aed581;
+  color: white;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.grid-demo .sidebar {
+  grid-area: sidebar;
+  background-color: #c5e1a5;
+  color: white;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.grid-demo .footer {
+  grid-area: footer;
+  background-color: #7cb342;
+  color: white;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* RESPONSIVE GRID */
+@media (max-width: 768px) {
+  .grid-demo {
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "footer";
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==== PROJECT 6 (TRANSITIONS & ANIMATIONS) ==== */
+.btn-animasi {
+  background-color: #28a745;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+  animation: fadeIn 2s infinite alternate;
+}
+
+.btn-animasi:hover {
+  background-color: #218838;
+  transform: scale(1.1);
+}
+
+/* ==== ANIMATIONS ==== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==== FOOTER ==== */
+footer {
+  background-color: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+/* ==== SCROLL TOP BUTTON ==== */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: none;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#scrollTopBtn:hover {
+  background: #0056b3;
+}
